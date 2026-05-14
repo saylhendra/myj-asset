@@ -1,0 +1,2 @@
+# myj-asset
+Assets
